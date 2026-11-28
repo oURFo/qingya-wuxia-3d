@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#111914">
+<title>沈青崖｜武俠角色展示</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header><a href="./" class="brand"><span>崖</span> 青崖圖鑑</a><a href="./assets/concept.png">查看原始概念圖</a></header>
+<main>
+  <section class="intro">
+    <div class="eyebrow">原創武俠角色</div>
+    <h1>沈青崖</h1>
+    <p>墨青雲紋袍、玉柄長劍。一名行走於山霧間的遊俠。</p>
+    <a class="art" href="./assets/concept.png"><img src="./assets/concept.png" alt="沈青崖身著雲紋長袍，在山巔持劍而立"><span>AI 概念圖</span></a>
+  </section>
+  <section class="viewer" aria-label="沈青崖 3D 模型">
+    <div id="stage"></div>
+    <div class="caption"><span>角色模型</span><p>拖曳旋轉 · 滾輪縮放 · 方向鍵調整視角</p></div>
+    <p id="status" role="status">載入 3D 模型中…</p>
+    <div class="controls" aria-label="模型控制">
+      <button id="idle" type="button" aria-pressed="true" disabled>待機動作</button>
+      <button id="spin" type="button" aria-pressed="false" disabled>自動旋轉</button>
+      <button id="reset" type="button" disabled>重設視角</button>
+    </div>
+  </section>
+</main>
+<script type="module" src="./viewer.js"></script>
+</body>
+</html>
